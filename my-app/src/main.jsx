@@ -4,11 +4,21 @@ import {createBrowserRouter, RouterProvider} from "react-router-dom";
 import './index.css'
 import App from './App.jsx'
 import Landing from './landing.jsx'
+import Login from './login.jsx';
+import Signup from './signup.jsx';
 
 const router=createBrowserRouter([
   {
     path:"/",
     element: <Landing />
+  },
+  {
+    path:"/login",
+    element: <Login />
+  },
+  {
+    path:"/signup",
+    element: <Signup />
   }
 ])
 
